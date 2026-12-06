@@ -1,0 +1,33 @@
+name: 열쇠 관리 (Threads)
+
+on:
+  schedule:
+    - cron: "17 0 * * 1"   # 매주 월요일 오전 9시 17분(한국): 두 계정 Threads 열쇠 자동 연장
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "exchange(승인 코드 → 열쇠 저장) / refresh(지금 연장)"
+        default: exchange
+      code:
+        description: "승인 페이지에 나온 코드 (exchange 때만)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  tokens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pynacl
+      - name: 실행
+        env:
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_TOKEN_GLIMPSE: ${{ secrets.THREADS_TOKEN_GLIMPSE }}
+          CODE: ${{ github.event.inputs.code }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'refresh' }}"
+          if [ "$MODE" = "exchange" ]; then echo "::add-mask::$CODE"; python scripts/tokens.py exchange; else python scripts/tokens.py refresh; fi
