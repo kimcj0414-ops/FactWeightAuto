@@ -1,0 +1,113 @@
+{
+  "id": "015-tiananmen",
+  "title": "천안문 1989 (15편)",
+  "status": "draft",
+  "publish_at": "",
+  "caption": "정부가 발표한 숫자는 241명이었습니다.\n\n1989년 6월 4일, 중국 공산당은 민주화를 요구하던 학생과 시민에게 군대를 보냈습니다. 국제앰네스티는 수백 명, 어쩌면 수천 명이 숨졌다고 봅니다. 30년 넘게 이 날을 기억해 온 홍콩의 촛불도 이제 꺼졌습니다.\n\n#천안문 #6월4일 #중국공산당 #홍콩 #언론자유 #팩트체크",
+  "threads_text": "1989년 6월 4일, 중국 군대는\n민주화를 요구하던 시민에게 총을 쐈습니다.\n정부 발표는 241명, 앰네스티는 수백~수천 명으로 봅니다.\n\n죽은 사람의 수조차 말할 수 없는 사회에서\n다른 진실은 얼마나 안전할까요?",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "중국 정부가",
+        "발표한 숫자"
+      ],
+      "accent": [
+        "241명"
+      ],
+      "sub": [
+        "1989년 6월 4일,",
+        "천안문"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "1989년 6월 3~4일 밤",
+      "lines": [
+        "탱크와 총으로",
+        "광장을 비웠다"
+      ],
+      "sub": [
+        "민주화를 요구한 학생과 시민에게",
+        "군대가 발포했습니다."
+      ],
+      "source": "Amnesty International, Britannica"
+    },
+    {
+      "type": "text",
+      "kicker": "정부 발표: 241명 (군인 포함)",
+      "lines": [
+        "\"수백 명,",
+        "어쩌면 수천 명\""
+      ],
+      "sub": [
+        "국제앰네스티의 판단.",
+        "정부 숫자는 크게 줄였을",
+        "가능성이 높습니다."
+      ],
+      "source": "Amnesty International, Britannica"
+    },
+    {
+      "type": "text",
+      "kicker": "그 뒤",
+      "lines": [
+        "수만 명을",
+        "잡아 가뒀다"
+      ],
+      "sub": [
+        "지금도 중국에서는",
+        "이 날을 말할 수 없습니다."
+      ],
+      "source": "Amnesty International"
+    },
+    {
+      "type": "text",
+      "kicker": "홍콩마저",
+      "lines": [
+        "촛불 추모도",
+        "금지됐다"
+      ],
+      "sub": [
+        "2020년 추모 집회 금지,",
+        "2021년 주최 단체 강제 해산,",
+        "2026년 8월 간부들 유죄."
+      ],
+      "source": "Human Rights Watch (2026.8.21), Al Jazeera"
+    },
+    {
+      "type": "closing",
+      "lines": [
+        "기억을 지우는",
+        "권력은",
+        "역사를 두려워합니다"
+      ],
+      "sub": [
+        "그래서 우리는",
+        "더 또렷이 기억해야 합니다."
+      ],
+      "cta": "팔로우하고 함께 기록해요"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Britannica, Tiananmen Square incident (government count 241 incl. soldiers)",
+      "url": "https://www.britannica.com/event/Tiananmen-Square-incident"
+    },
+    {
+      "name": "Amnesty International, The 1989 Tiananmen crackdown",
+      "url": "https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/"
+    },
+    {
+      "name": "Human Rights Watch, Hong Kong activists convicted for Tiananmen vigils (2026.8.21)",
+      "url": "https://www.hrw.org/news/2026/08/21/hong-kong-activists-convicted-for-tiananmen-vigils"
+    },
+    {
+      "name": "ecoi.net (HRW), vigil banned 2020-2021, Alliance forced to disband 2021",
+      "url": "https://www.ecoi.net/en/document/2143945.html"
+    },
+    {
+      "name": "Al Jazeera, Why are Hong Kong's Tiananmen vigil organisers facing prison (2026.8.21)",
+      "url": "https://www.aljazeera.com/news/2026/8/21/why-are-hong-kongs-tiananmen-vigil-organisers-facing-prison"
+    }
+  ]
+}
