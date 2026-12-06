@@ -228,6 +228,8 @@ def run(force_folder=None):
     ok = True
     if not force_folder:
         ok = finish_partial()
+        if now.date().toordinal() % 2 == 0:  # 격일: 짝수 날은 스치듯 어른 차례 (2026-12-06 = 스치듯 어른)
+            print("오늘은 스치듯 어른 차례예요 (팩트의 무게는 내일)."); return ok
         if published_today(now):
             print("오늘은 이미 한 편 올렸어요."); return True
         if not time_slot_ok(now):
