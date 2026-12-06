@@ -1,0 +1,120 @@
+{
+  "id": "019-khmer-rouge",
+  "title": "크메르 루주 킬링필드 (19편)",
+  "status": "draft",
+  "publish_at": "",
+  "caption": "평등한 농민의 나라를 만들겠다던 혁명은 무덤을 남겼습니다.\n\n1975~1979년 캄보디아의 크메르 루주 정권 아래 약 170만 명, 인구의 21%가 숨졌습니다. 정권은 수도 프놈펜 시민 최소 200만 명을 총구로 농촌에 몰아냈습니다. 유엔 지원 재판소는 2018년 이를 '제노사이드'로 판결했습니다.\n\n#크메르루주 #킬링필드 #캄보디아 #공산주의 #제노사이드 #팩트체크",
+  "threads_text": "1975년부터 4년 동안 캄보디아에서는\n인구 4명 중 1명꼴인 약 170만 명이 숨졌습니다.\n모두가 평등한 농민의 나라를 만들겠다던 정권 아래서였습니다.\n\n평등을 위해 개인을 지워도 된다는 생각,\n그 끝이 어디인지 우리는 이미 알고 있지 않을까요?",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "국민 4명 중 1명이"
+      ],
+      "accent": [
+        "사라졌다"
+      ],
+      "sub": [
+        "캄보디아",
+        "킬링필드"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "1975년 4월",
+      "lines": [
+        "수도를",
+        "통째로 비웠다"
+      ],
+      "sub": [
+        "프놈펜 시민 최소 200만 명을",
+        "총구로 농촌에 몰아냈습니다."
+      ],
+      "source": "ECCC 판결 (UN News, 2014)"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "희생자 (1975~1979년)"
+      ],
+      "number": "약 170만 명",
+      "main": [
+        "당시 인구의",
+        "21%"
+      ],
+      "sub": [
+        "추정치는 학자마다 다름",
+        "(150만~220만 명)"
+      ],
+      "source": "Yale Cambodian Genocide Program"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "확인된 집단 매장 구덩이"
+      ],
+      "number": "약 1만 9천 개",
+      "main": [
+        "학살이",
+        "남긴 자리"
+      ],
+      "sub": [
+        "매장지 309곳,",
+        "정권이 운영한 감옥 158곳"
+      ],
+      "source": "Yale Genocide Studies Program"
+    },
+    {
+      "type": "text",
+      "kicker": "40년 만의 판결 (2018.11.16)",
+      "lines": [
+        "\"제노사이드\""
+      ],
+      "sub": [
+        "유엔 지원 특별재판소가",
+        "최고 지도부 2명에게",
+        "종신형을 선고했습니다."
+      ],
+      "source": "ECCC (Yale GSP, CBS News)"
+    },
+    {
+      "type": "closing",
+      "lines": [
+        "평등을 내세운",
+        "혁명이",
+        "무덤을 남겼습니다"
+      ],
+      "sub": [
+        "개인의 자유를 지우는 이념은",
+        "결국 사람을 지웁니다."
+      ],
+      "cta": "팔로우하고 함께 기록해요"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Yale Cambodian Genocide Program (approx. 1.7 million, 21%)",
+      "url": "https://macmillan.yale.edu/node/3003267/cambodian-genocide-program"
+    },
+    {
+      "name": "Yale GSP (309 mass-grave sites, 19,000 pits, 158 prisons)",
+      "url": "https://macmillan.yale.edu/gsp/kinyarwanda"
+    },
+    {
+      "name": "UN News, ECCC sentences Khmer Rouge leaders (2 million forcibly transferred from Phnom Penh)",
+      "url": "https://news.un.org/en/node/474662"
+    },
+    {
+      "name": "Yale GSP, Tribunal convicts two Khmer Rouge leaders of genocide (2018)",
+      "url": "https://macmillan.yale.edu/gsp/stories/un-backed-tribunal-convicts-two-khmer-rouge-leaders-genocide"
+    },
+    {
+      "name": "CBS News, Last surviving leaders get life sentences (2018.11.16)",
+      "url": "https://www.cbsnews.com/news/khmer-rouge-regime-last-surviving-leaders-get-life-sentences-2018-11-16/"
+    },
+    {
+      "name": "Heuveline, The boundaries of genocide (UCLA)",
+      "url": "https://escholarship.org/content/qt0n9512vk/qt0n9512vk.pdf?t=rhmad3"
+    }
+  ]
+}

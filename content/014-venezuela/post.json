@@ -1,0 +1,132 @@
+{
+  "id": "014-venezuela",
+  "title": "석유 부국 베네수엘라의 탈출 (14편)",
+  "status": "draft",
+  "publish_at": "",
+  "caption": "석유가 가장 많은 나라에서 국민 790만 명이 떠났습니다.\n\n베네수엘라의 확인된 석유 매장량은 세계 1위입니다. 그러나 정부가 돈을 찍어 살림을 메우자 2018년 물가는 13만% 넘게 올랐고, 석유 수출액은 4년 만에 반 토막 아래로 떨어졌습니다. 전쟁도 없이 세계 3번째로 많은 이주민이 생겼습니다.\n\n#베네수엘라 #사회주의 #초인플레이션 #난민 #시장경제 #팩트체크",
+  "threads_text": "베네수엘라는 석유 매장량 세계 1위 나라입니다.\n그런데 2018년 물가는 13만% 넘게 올랐고\n국민 약 790만 명이 나라를 떠났습니다.\n\n땅속의 자원이 아니라 제도가 나라의 운명을 가른다면,\n우리가 지켜야 할 제도는 무엇일까요?",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "석유가 가장 많은 나라"
+      ],
+      "accent": [
+        "790만 명이",
+        "떠났다"
+      ],
+      "sub": [
+        "베네수엘라 이야기"
+      ]
+    },
+    {
+      "type": "stat",
+      "label": [
+        "확인된 석유 매장량"
+      ],
+      "number": "세계 1위",
+      "main": [
+        "약 3,030억 배럴,",
+        "사우디보다 많다"
+      ],
+      "sub": [
+        "세계 매장량의",
+        "약 5분의 1"
+      ],
+      "source": "OPEC (Statista), Al Jazeera"
+    },
+    {
+      "type": "bars",
+      "label": [
+        "석유 수출액",
+        "(억 달러)"
+      ],
+      "max": 717,
+      "rows": [
+        {
+          "name": "2014년",
+          "value": 717,
+          "text": "717억",
+          "tone": "good"
+        },
+        {
+          "name": "2018년",
+          "value": 298,
+          "text": "298억",
+          "tone": "bad"
+        }
+      ],
+      "source": "Banco Central de Venezuela (AFP 보도)"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "2018년 물가 상승률"
+      ],
+      "number": "130,060%",
+      "main": [
+        "돈을 찍어",
+        "나라 살림을 메웠다"
+      ],
+      "sub": [
+        "베네수엘라 중앙은행이",
+        "직접 발표한 수치입니다."
+      ],
+      "source": "Banco Central de Venezuela (AFP, 아시아경제 보도)"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "해외로 떠난 국민"
+      ],
+      "number": "약 790만 명",
+      "main": [
+        "전쟁 없는 나라에서",
+        "벌어진 탈출"
+      ],
+      "sub": [
+        "강제 이주 규모",
+        "세계 3위 국적"
+      ],
+      "source": "R4V (2025.11), UNHCR Americas Trends 2025"
+    },
+    {
+      "type": "closing",
+      "lines": [
+        "자원이 나라를",
+        "부자로 만들지 않습니다"
+      ],
+      "sub": [
+        "재산권과 시장,",
+        "그리고 자유가 만듭니다."
+      ],
+      "cta": "팔로우하고 함께 기록해요"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Statista/OPEC, largest proven crude reserves (303 bn barrels)",
+      "url": "https://statista.com/chart/amp/16830/countries-with-the-largest-proven-crude-oil-reserves"
+    },
+    {
+      "name": "Al Jazeera, Venezuela has the world's most oil (2025.9.4)",
+      "url": "https://www.aljazeera.com/news/2025/9/4/venezuela-has-the-worlds-most-oil-why-doesnt-it-earn-more-from-exports"
+    },
+    {
+      "name": "AFP via Inquirer, Venezuela claims 130,000% inflation; oil exports $71.7bn(2014)->$29.8bn(2018)",
+      "url": "https://newsinfo.inquirer.net/?p=1124723"
+    },
+    {
+      "name": "아시아경제, 130,060.2% inflation",
+      "url": "https://view.asiae.co.kr/en/article/2026010910362298371"
+    },
+    {
+      "name": "EUAA citing R4V, 7.9 million Venezuelans abroad (2025.11)",
+      "url": "https://www.euaa.europa.eu/print/pdf/node/32013"
+    },
+    {
+      "name": "UNHCR Americas Trends 2025 (third largest group by nationality)",
+      "url": "https://www.unhcr.org/sites/default/files/2026-06/Americas-trends-forced-displacement-in-2025.pdf"
+    }
+  ]
+}

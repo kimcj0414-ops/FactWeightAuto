@@ -1,0 +1,126 @@
+{
+  "id": "016-great-leap",
+  "title": "대약진 운동 대기근 (16편)",
+  "status": "draft",
+  "publish_at": "",
+  "caption": "사람이 굶어 죽는 동안 곡식은 배에 실려 나갔습니다.\n\n마오쩌둥의 대약진 운동(1958~1962) 뒤 중국에서는 최소 1,500만 명이 굶어 죽었습니다. 학자에 따라 4,500만 명까지 봅니다. 기근 기간에도 정부는 외화를 벌려고 곡식 약 960만 톤을 수출했습니다.\n\n#대약진운동 #마오쩌둥 #중국공산당 #계획경제 #대기근 #팩트체크",
+  "threads_text": "대약진 운동 뒤 중국에서는\n최소 1,500만 명이 굶어 죽었습니다.\n그 사이 정부는 곡식 약 960만 톤을 해외에 팔았습니다.\n\n모든 것을 국가가 계획하면 모두가 배부를 거라는 약속,\n그 약속의 값은 누가 치렀을까요?",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "곡식을 팔면서"
+      ],
+      "accent": [
+        "국민을",
+        "굶겼다"
+      ],
+      "sub": [
+        "마오쩌둥의",
+        "대약진 운동"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "1958년 시작",
+      "lines": [
+        "공산당이",
+        "농사를 계획했다"
+      ],
+      "sub": [
+        "인민공사로 땅과 노동을 모으고",
+        "수확량은 부풀려 보고됐습니다."
+      ],
+      "source": "Meng·Qian·Yared (NBER), Britannica"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "굶어 숨진 사람",
+        "(1959~1961년)"
+      ],
+      "number": "최소 1,500만 명",
+      "main": [
+        "인류 역사상",
+        "가장 큰 기근"
+      ],
+      "sub": [
+        "추정치는 학자마다 다름",
+        "(1,500만~4,500만 명)"
+      ],
+      "source": "Britannica, Yang Jisheng, Frank Dikötter (NYRB)"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "기근 중 수출한 곡식"
+      ],
+      "number": "약 960만 톤",
+      "main": [
+        "사람이 굶어 죽는데",
+        "곡식은 해외로"
+      ],
+      "sub": [
+        "소련 빚을 갚고",
+        "외화를 벌기 위해서였습니다."
+      ],
+      "source": "Kasahara & Li (UBC·HKU 연구, CESifo)"
+    },
+    {
+      "type": "text",
+      "kicker": "공산당 평가 (1981)",
+      "lines": [
+        "'실수'라고",
+        "불렀다"
+      ],
+      "sub": [
+        "수천만 명의 죽음을",
+        "한 단어로 덮었습니다."
+      ],
+      "source": "CCP 역사결의 (1981)"
+    },
+    {
+      "type": "closing",
+      "lines": [
+        "모든 것을 계획한 국가는",
+        "굶주림을",
+        "막지 못했습니다"
+      ],
+      "sub": [
+        "자유로운 시장이 없으면",
+        "잘못을 고칠 길도 없습니다."
+      ],
+      "cta": "팔로우하고 함께 기록해요"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Britannica, Great Leap Forward (recent estimates 45 million)",
+      "url": "https://www.britannica.com:443/facts/Great-Leap-Forward"
+    },
+    {
+      "name": "NYRB, Who killed more (Yang Jisheng 35~36 million, Dikötter 45 million)",
+      "url": "https://www.nybooks.com/daily/2018/02/05/who-killed-more-hitler-stalin-or-mao/"
+    },
+    {
+      "name": "Kasahara & Li, Grain Exports and the Causes of China's Great Famine (9.6 million tons exported)",
+      "url": "https://www.cirje.e.u-tokyo.ac.jp/research/workshops/emf/paper2017/emf0122.pdf"
+    },
+    {
+      "name": "CESifo WP 6790 (exports to repay Soviet loans)",
+      "url": "https://www.cesifo.org/DocDL/cesifo1_wp6790.pdf"
+    },
+    {
+      "name": "NBER conference paper (inflated yields)",
+      "url": "https://conference.nber.org/conf_papers/f88342/f88342.pdf"
+    },
+    {
+      "name": "Meng, Qian, Yared, Institutional Causes of China's Great Famine (NBER)",
+      "url": "https://www.nber.org/papers/w16361.pdf"
+    },
+    {
+      "name": "Wikipedia, Great Chinese Famine (CCP 1981 resolution: mistakes of GLF)",
+      "url": "https://en.wikipedia.org/wiki/Great_Chinese_Famine"
+    }
+  ]
+}

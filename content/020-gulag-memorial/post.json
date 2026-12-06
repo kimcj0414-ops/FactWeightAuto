@@ -1,0 +1,143 @@
+{
+  "id": "020-gulag-memorial",
+  "title": "굴라그와 메모리알 (20편)",
+  "status": "draft",
+  "publish_at": "",
+  "caption": "수용소의 기억을 지키던 단체가 법정에서 해산됐습니다.\n\n소련 강제노동수용소 굴라그를 거쳐 간 사람은 약 1,800만 명, 수용소 안팎에서 숨진 사람은 150만~170만 명으로 추정됩니다. 이 희생자들을 기록해 온 러시아 인권단체 메모리알은 2021년 12월 28일 러시아 대법원의 명령으로 해산됐습니다.\n\n#굴라그 #소련 #러시아 #메모리알 #인권 #팩트체크",
+  "threads_text": "소련 굴라그를 거쳐 간 사람은 약 1,800만 명입니다.\n그 희생자들을 30년 넘게 기록해 온 단체 메모리알은\n2021년 러시아 대법원 명령으로 해산됐습니다.\n\n과거의 잘못을 기록하는 일까지 막는 국가라면\n그 국가는 무엇을 반복하려는 걸까요?",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "1,800만 명이",
+        "거쳐 간"
+      ],
+      "accent": [
+        "굴라그"
+      ],
+      "sub": [
+        "소련 강제노동수용소와",
+        "그 기억을 지운 법정"
+      ]
+    },
+    {
+      "type": "stat",
+      "label": [
+        "수용소를 거쳐 간 사람",
+        "(1929~1953년)"
+      ],
+      "number": "약 1,800만 명",
+      "main": [
+        "강제노동으로",
+        "돌아간 나라"
+      ],
+      "sub": [
+        "별도로 600만~700만 명이",
+        "강제 유배를 당했습니다."
+      ],
+      "source": "Anne Applebaum, Gulag: A History; Encyclopedia.com"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "수용소에서 숨진 사람"
+      ],
+      "number": "150만~170만 명",
+      "main": [
+        "수용 중 또는",
+        "석방 직후 사망"
+      ],
+      "sub": [
+        "추정치는 학자마다 다름"
+      ],
+      "source": "Britannica, Wheatcroft (Soviet archives)"
+    },
+    {
+      "type": "text",
+      "kicker": "기억을 지킨 단체",
+      "lines": [
+        "메모리알"
+      ],
+      "sub": [
+        "사하로프 등이 세운",
+        "러시아에서 가장 오래된",
+        "인권단체입니다."
+      ],
+      "source": "Freedom House (2021.12.28)"
+    },
+    {
+      "type": "text",
+      "kicker": "2021년 12월 28일",
+      "lines": [
+        "러시아 대법원,",
+        "해산 명령"
+      ],
+      "sub": [
+        "'외국 대리인'법 위반이라며",
+        "기록하는 단체를 없앴습니다."
+      ],
+      "source": "Bloomberg, Al Jazeera (2021.12.28)"
+    },
+    {
+      "type": "text",
+      "kicker": "검사: \"역사 왜곡\"",
+      "lines": [
+        "\"역사를 지우려는",
+        "시도\""
+      ],
+      "sub": [
+        "미국 대사의 비판입니다.",
+        "기록을 없앤 쪽은",
+        "정부였습니다."
+      ],
+      "source": "Washington Post (Nation Thailand 재게재)"
+    },
+    {
+      "type": "closing",
+      "lines": [
+        "과거를 지우는",
+        "권력은",
+        "같은 잘못을 반복합니다"
+      ],
+      "sub": [
+        "기록하는 자유가",
+        "다음 희생을 막습니다."
+      ],
+      "cta": "팔로우하고 함께 기록해요"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopedia.com, Gulag (some 18 million passed through, 6-7 million internal exile)",
+      "url": "https://www.encyclopedia.com/social-sciences-and-law/law/crime-and-law-enforcement/gulag"
+    },
+    {
+      "name": "Applebaum, Gulag: A History, appendix 'How Many?'",
+      "url": "https://www.oocities.org/rf_mikael/howmany.html"
+    },
+    {
+      "name": "Britannica, Gulag (1.2-1.7 million deaths)",
+      "url": "https://www.britannica.com/place/Gulag"
+    },
+    {
+      "name": "Wikipedia, Gulag (1.5-1.7 million perished there or soon after release; Healey, Wheatcroft)",
+      "url": "https://en.wikipedia.org/wiki/Gulag"
+    },
+    {
+      "name": "Freedom House, Closure of country's oldest human rights organization (2021.12.28)",
+      "url": "https://freedomhouse.org/index%2Ephp/article/russia-closure-countrys-oldest-human-rights-organization-disgrace"
+    },
+    {
+      "name": "Bloomberg, Russia orders rights group chronicling repression to close (foreign agent law)",
+      "url": "https://www.bloomberg.com/news/articles/2021-12-28/russia-orders-rights-group-chronicling-repression-to-close"
+    },
+    {
+      "name": "Al Jazeera, Russian court orders closure of Memorial",
+      "url": "https://www.aljazeera.com/news/2021/12/28/russia-supreme-court-orders-closure-of-leading-rights-group"
+    },
+    {
+      "name": "Nation Thailand (Washington Post), prosecutor 'distorting history', US ambassador 'erase history'",
+      "url": "https://nationthailand.com/international/40010536"
+    }
+  ]
+}

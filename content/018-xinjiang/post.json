@@ -1,0 +1,116 @@
+{
+  "id": "018-xinjiang",
+  "title": "신장 위구르 수용소 (18편)",
+  "status": "draft",
+  "publish_at": "",
+  "caption": "이름을 '직업훈련센터'로 바꿔도 사실은 바뀌지 않습니다.\n\n중국 정부는 신장의 시설을 직업훈련센터라 부르고 2019년엔 \"모두 졸업해 행복하게 산다\"고 했습니다. 그러나 증거는 내놓지 않았습니다. 유엔 인권사무소는 2022년, 이곳의 구금이 '반인도범죄에 해당할 수 있다'고 결론 내렸습니다.\n\n#신장 #위구르 #중국공산당 #인권 #유엔 #팩트체크",
+  "threads_text": "중국 정부는 신장의 시설을\n'직업훈련센터'라 부르고, 모두 졸업했다고 말합니다.\n유엔 인권사무소는 반인도범죄에 해당할 수 있다고 봤습니다.\n\n국가가 '교육'이라는 이름으로 사람을 가둘 수 있다면,\n그 교육은 누구를 위한 것일까요?",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "직업훈련소라는"
+      ],
+      "accent": [
+        "수용소"
+      ],
+      "sub": [
+        "중국 신장 위구르"
+      ]
+    },
+    {
+      "type": "text",
+      "kicker": "중국 정부 주장",
+      "lines": [
+        "\"직업 교육",
+        "훈련센터\""
+      ],
+      "sub": [
+        "2019년엔 \"모두 졸업해",
+        "행복하게 산다\"고 했습니다."
+      ],
+      "source": "China Daily, AP (2019.12.9)"
+    },
+    {
+      "type": "stat",
+      "label": [
+        "갇힌 것으로 추정"
+      ],
+      "number": "100만 명 이상",
+      "main": [
+        "위구르인 등",
+        "무슬림 소수민족"
+      ],
+      "sub": [
+        "유엔 인종차별철폐위원회가",
+        "'신빙성 있다'고 본 추정"
+      ],
+      "source": "UN CERD (2018), Amnesty International"
+    },
+    {
+      "type": "text",
+      "kicker": "졸업했다면서",
+      "lines": [
+        "증거는",
+        "내놓지 않았다"
+      ],
+      "sub": [
+        "국제앰네스티는 석방 증거를",
+        "공개하라고 요구했습니다."
+      ],
+      "source": "AP, Amnesty International (2019.12)"
+    },
+    {
+      "type": "text",
+      "kicker": "유엔 인권사무소 (2022.8.31)",
+      "lines": [
+        "\"반인도범죄에",
+        "해당할 수 있다\""
+      ],
+      "sub": [
+        "고문 등 학대에 대한",
+        "신빙성 있는 증거도 확인했습니다."
+      ],
+      "source": "OHCHR Assessment on Xinjiang (2022.8.31)"
+    },
+    {
+      "type": "closing",
+      "lines": [
+        "이름을 바꿔도",
+        "감옥은",
+        "감옥입니다"
+      ],
+      "sub": [
+        "말을 바꾸는 권력보다",
+        "사실을 믿어야 합니다."
+      ],
+      "cta": "팔로우하고 함께 기록해요"
+    }
+  ],
+  "sources": [
+    {
+      "name": "China Daily, Trainees 'have all graduated' (2019.12.10)",
+      "url": "https://www.chinadaily.com.cn/a/201912/10/WS5dee987ba310cf3e3557cf63.html"
+    },
+    {
+      "name": "AP via Inquirer, China claims everyone in Xinjiang camps has graduated",
+      "url": "https://newsinfo.inquirer.net/?p=1199792"
+    },
+    {
+      "name": "Amnesty International, Government must show proof (2019.12)",
+      "url": "https://www.amnesty.org/en/latest/news/2019/12/china-government-must-show-proof-that-xinjiang-detainees-have-been-released-2/"
+    },
+    {
+      "name": "OHCHR Assessment of human rights concerns in Xinjiang (2022.8.31)",
+      "url": "https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region"
+    },
+    {
+      "name": "Human Rights Watch, New UN report alleges crimes against humanity",
+      "url": "https://www.hrw.org/news/2022/09/01/china-new-un-report-alleges-crimes-against-humanity"
+    },
+    {
+      "name": "Wikipedia, UN Xinjiang report (CERD 1 million credible; torture evidence)",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_Xinjiang_Report"
+    }
+  ]
+}
