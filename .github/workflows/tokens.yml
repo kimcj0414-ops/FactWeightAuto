@@ -2,7 +2,8 @@ name: 열쇠 관리 (Threads)
 
 on:
   schedule:
-    - cron: "17 0 * * 1"   # 매주 월요일 오전 9시 17분(한국): 두 계정 Threads 열쇠 자동 연장
+    - cron: "17 0 1,15 * *"   # 매달 1일·15일 오전 9시 17분(한국): 두 계정 Threads 열쇠 연장
+    - cron: "17 0 2,16 * *"   # 다음 날 같은 시각: 전날 연장이 실패했을 때만 다시 시도
   workflow_dispatch:
     inputs:
       mode:
@@ -14,14 +15,28 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   tokens:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: pip install -q pynacl
+      - name: 재시도 날인데 전날 성공했으면 건너뜀
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=$(TZ=Asia/Seoul date +%-d)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$D" = 2 ] || [ "$D" = 16 ]; }; then
+            LAST=$(gh run list -R "$GITHUB_REPOSITORY" --workflow tokens.yml --event schedule --status completed -L 1 --json conclusion -q '.[0].conclusion')
+            if [ "$LAST" = "success" ]; then echo "전날 연장 성공 → 건너뜀"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+          fi
+      - if: steps.gate.outputs.skip != '1'
+        uses: actions/checkout@v4
+      - if: steps.gate.outputs.skip != '1'
+        run: pip install -q pynacl
       - name: 실행
+        if: steps.gate.outputs.skip != '1'
         env:
           THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
           GH_PAT: ${{ secrets.GH_PAT }}

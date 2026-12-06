@@ -2,7 +2,7 @@
 
 exchange <code> : 승인 코드(threads-callback 페이지에 나온 것)를 60일짜리 열쇠로 바꿔서
                   그 계정의 저장소 비밀 값에 저장한다. 계정은 열쇠 주인(/me)으로 자동 판별.
-refresh         : 두 계정의 Threads 열쇠를 새 60일짜리로 연장해서 다시 저장한다 (매주 자동).
+refresh         : 두 계정의 Threads 열쇠를 새 60일짜리로 연장해서 다시 저장한다 (매달 1·15일, 실패 시 다음 날 재시도).
 필요한 비밀 값 (이 저장소):
   THREADS_APP_SECRET  Threads 앱 시크릿 (WeightOfFacts Auto → 설정)
   GH_PAT              두 저장소의 Secrets 를 쓸 수 있는 GitHub 개인 열쇠
