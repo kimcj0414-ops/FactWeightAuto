@@ -1,0 +1,18 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threads 승인 코드</title>
+<style>body{font-family:system-ui,'Malgun Gothic',sans-serif;max-width:640px;margin:60px auto;padding:0 20px;color:#111}
+h1{font-size:24px}.box{background:#f3f4f6;border-radius:12px;padding:16px;word-break:break-all;font-family:monospace;font-size:14px}
+button,a.btn{display:inline-block;margin-top:14px;padding:12px 18px;border-radius:10px;border:0;background:#1f6feb;color:#fff;font-size:16px;text-decoration:none;cursor:pointer}
+.muted{color:#666;font-size:14px}</style></head><body>
+<h1>Threads 승인 완료</h1>
+<p>계정: <b id="acc">-</b></p>
+<p class="muted">아래 코드는 1시간 동안 한 번만 쓸 수 있어요. 복사해서 GitHub '열쇠 관리' 실행 화면의 <b>code</b> 칸에 붙여 넣으세요.</p>
+<div class="box" id="code">(코드 없음)</div>
+<button id="copy">① 코드 복사</button>
+<a class="btn" href="https://github.com/kimcj0414-ops/FactWeightAuto/actions/workflows/tokens.yml" target="_blank">② GitHub 실행 화면 열기</a>
+<script>
+const p=new URLSearchParams(location.search);const code=(p.get('code')||'').replace(/#_$/,'');
+document.getElementById('code').textContent=code||'(코드 없음: '+(p.get('error_description')||p.get('error')||'승인이 취소됐어요')+')';
+document.getElementById('acc').textContent=p.get('state')||'-';
+document.getElementById('copy').onclick=()=>navigator.clipboard.writeText(code).then(()=>{document.getElementById('copy').textContent='복사됨 ✓'});
+</script></body></html>
