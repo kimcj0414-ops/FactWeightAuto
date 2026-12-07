@@ -201,14 +201,14 @@ def published_today(now):
 
 
 def time_slot_ok(now):
-    """매일 오후 5시~6시 사이 '그날의 무작위 분'이 지나면 올린다.
-    무작위 분은 날짜로 정해져서 하루 동안은 같은 값. 늦게 깨어난 경우 6시대에 따라잡기."""
+    """오후 5시대 '그날의 무작위 분'이 지나면 올린다. 무작위 분은 날짜로 정해진다.
+    GitHub 예약 실행이 몇 시간씩 늦거나 빠지는 일이 잦아(2026-12) 자정 전까지 따라잡는다."""
     import hashlib
     target = int(hashlib.md5(now.date().isoformat().encode()).hexdigest(), 16) % 56  # 0~55분
     if now.hour == 17:
         print(f"오늘 목표 시각: 17:{target:02d}")
         return now.minute >= target
-    return now.hour == 18  # 실행이 늦어졌을 때만
+    return 18 <= now.hour <= 23  # 실행이 늦어졌을 때 그날 자정 전까지 따라잡기
 
 
 def finish_partial():
