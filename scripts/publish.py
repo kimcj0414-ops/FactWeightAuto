@@ -233,7 +233,18 @@ def run(force_folder=None):
         if published_today(now):
             print("오늘은 이미 한 편 올렸어요."); return True
         if not time_slot_ok(now):
-            print("아직 올릴 시간이 아니에요."); return True
+            # GitHub 예약 실행은 하루 몇 번만, 아무 때나 깨어난다(2026-12). 목표 시각까지 5시간 40분 안이면
+            # 이 실행이 기다렸다가 직접 올린다 (공개 저장소라 기다리는 시간은 무료).
+            import hashlib, time
+            m = int(hashlib.md5(now.date().isoformat().encode()).hexdigest(), 16) % 56
+            tgt = now.replace(hour=17, minute=m, second=0, microsecond=0)
+            wait = (tgt - now).total_seconds()
+            if 0 < wait <= 5 * 3600 + 40 * 60:
+                print(f"목표 시각 17:{m:02d}까지 {int(wait // 60)}분 기다렸다가 올려요."); sys.stdout.flush()
+                time.sleep(wait + 5)
+                now = datetime.datetime.now(KST)
+            else:
+                print("아직 올릴 시간이 아니에요."); return True
     folders = [force_folder] if force_folder else sorted(os.path.dirname(p) for p in glob.glob("content/*/post.json"))
     done = 0
     for folder in folders:

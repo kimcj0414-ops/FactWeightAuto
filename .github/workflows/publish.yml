@@ -29,6 +29,7 @@ concurrency:
 jobs:
   work:
     runs-on: ubuntu-latest
+    timeout-minutes: 355   # 목표 시각까지 기다리는 실행이 있어서 (최대 5시간 40분)
     env:
       THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
