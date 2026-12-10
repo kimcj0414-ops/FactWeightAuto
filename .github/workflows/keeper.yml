@@ -1,0 +1,48 @@
+name: 시계 (정시 실행 담당)
+
+# GitHub 예약 실행이 하루 몇 번만, 몇 시간씩 늦게 깨어나서(2026-12) 만든 자체 시계.
+# 이 작업이 잠들었다가 정해진 시각에 업로드/댓글 작업을 깨우고, 다음 시계를 깨운 뒤 끝난다.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */2 * * *"   # 사슬이 끊겼을 때 다시 잇는 용도 (이미 돌고 있으면 바로 끝남)
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: keeper
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EVENTS: "12:37=publish.yml:comments,17:00=publish.yml:run,22:37=publish.yml:comments"
+    steps:
+      - name: 이미 다른 시계가 돌고 있으면 끝내기
+        id: alive
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow keeper.yml --json databaseId,status \
+                 -q "[.[] | select(.databaseId != ${{ github.run_id }} and (.status==\"in_progress\" or .status==\"queued\" or .status==\"pending\" or .status==\"waiting\"))] | length")
+            if [ "$n" != "0" ]; then echo "시계가 이미 돌고 있어요 ($n)"; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+          fi
+      - if: steps.alive.outputs.skip != '1'
+        uses: actions/checkout@v4
+      - name: 다음 할 일 계산
+        if: steps.alive.outputs.skip != '1'
+        id: plan
+        run: python scripts/keeper.py
+      - name: 잠들기
+        if: steps.alive.outputs.skip != '1'
+        run: sleep ${{ steps.plan.outputs.sleep }}
+      - name: 할 일 깨우기
+        if: steps.alive.outputs.skip != '1' && steps.plan.outputs.workflow != ''
+        run: gh workflow run "${{ steps.plan.outputs.workflow }}" -R "$GITHUB_REPOSITORY" -f mode="${{ steps.plan.outputs.mode }}"
+      - name: 다음 시계 깨우기
+        if: always() && steps.alive.outputs.skip != '1'
+        run: gh workflow run keeper.yml -R "$GITHUB_REPOSITORY"
