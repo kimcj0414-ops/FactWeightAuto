@@ -88,6 +88,8 @@ def refresh():
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "refresh"
+    if mode == "share-pat":  # 보관소 열쇠(GH_PAT)를 스치듯 어른 저장소에도 넣는다
+        set_secret("kimcj0414-ops/PeekHumorAuto", "GH_PAT", PAT); sys.exit(0)
     if mode == "exchange":
         exchange(sys.argv[2] if len(sys.argv) > 2 else os.environ.get("CODE", ""))
     else:

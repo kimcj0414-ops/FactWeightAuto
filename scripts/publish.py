@@ -242,6 +242,10 @@ def run(force_folder=None):
                 now = datetime.datetime.now(KST)
             else:
                 print("아직 올릴 시간이 아니에요."); return True
+    if not force_folder and not any(due(json.load(open(p, encoding="utf-8")), now) and not json.load(open(p, encoding="utf-8")).get("published")
+                                    for p in glob.glob("content/*/post.json")):
+        import vault  # 올릴 시각이 됐을 때만 비공개 보관소에서 한 편을 가져온다
+        vault.bring_fact()
     folders = [force_folder] if force_folder else sorted(os.path.dirname(p) for p in glob.glob("content/*/post.json"))
     done = 0
     for folder in folders:

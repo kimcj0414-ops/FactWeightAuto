@@ -45,4 +45,4 @@ jobs:
           CODE: ${{ github.event.inputs.code }}
         run: |
           MODE="${{ github.event.inputs.mode || 'refresh' }}"
-          if [ "$MODE" = "exchange" ]; then echo "::add-mask::$CODE"; python scripts/tokens.py exchange; else python scripts/tokens.py refresh; fi
+          if [ "$MODE" = "share-pat" ]; then python scripts/tokens.py share-pat; elif [ "$MODE" = "exchange" ]; then echo "::add-mask::$CODE"; python scripts/tokens.py exchange; else python scripts/tokens.py refresh; fi

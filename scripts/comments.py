@@ -1,4 +1,4 @@
-"""최근 글의 댓글을 모아서 comments/inbox.json 에 저장한다 (답글은 사람이 확인 후 따로 올림).
+"""최근 글의 댓글을 모아서 비공개 보관소(content-vault) comments/inbox.json 에 저장한다 (답글은 사람이 확인 후 따로 올림).
 
 python scripts/comments.py
 """
@@ -27,7 +27,6 @@ if TH_TOKEN:
     except Exception as e:
         out["threads_error"] = str(e)[:300]
 
-os.makedirs("comments", exist_ok=True)
-with open("comments/inbox.json", "w", encoding="utf-8") as fp:
-    json.dump(out, fp, ensure_ascii=False, indent=2)
+import vault  # 댓글은 남이 못 보게 비공개 보관소에 저장 (2026-12)
+vault.save_comments(out)
 print(f"댓글 모음: 인스타 {len(out['instagram'])}개, Threads {len(out['threads'])}개")

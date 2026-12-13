@@ -36,8 +36,16 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_API_HOST: ${{ vars.IG_API_HOST || 'graph.facebook.com' }}
       IG_API_VERSION: ${{ vars.IG_API_VERSION || 'v22.0' }}
+      BOT_NAME: factweight-bot
     steps:
       - uses: actions/checkout@v4
+      - name: 비공개 보관소 받기 (올리기 전 글·댓글)
+        if: github.event.inputs.mode != 'check'
+        uses: actions/checkout@v4
+        with:
+          repository: kimcj0414-ops/content-vault
+          token: ${{ secrets.GH_PAT }}
+          path: vault
 
       - name: 할 일 정하기
         id: mode
@@ -89,7 +97,7 @@ jobs:
         if: always() && steps.mode.outputs.mode != 'check'
         run: |
           git config user.name "factweight-bot"; git config user.email "actions@github.com"
-          git add -A content; if [ -d comments ]; then git add -A comments; fi
+          git add -A content
           if ! git diff --cached --quiet; then
             git commit -m "업로드 결과 기록 ($(TZ=Asia/Seoul date '+%m-%d %H:%M'))"
             for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
