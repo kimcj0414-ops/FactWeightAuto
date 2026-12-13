@@ -1,7 +1,7 @@
 {
   "id": "015-tiananmen",
   "title": "천안문 1989 (15편)",
-  "status": "approved",
+  "status": "published",
   "publish_at": "",
   "caption": "정부가 발표한 숫자는 241명이었습니다.\n\n1989년 6월 4일, 중국 공산당은 민주화를 요구하던 학생과 시민에게 군대를 보냈습니다. 국제앰네스티는 수백 명, 어쩌면 수천 명이 숨졌다고 봅니다. 30년 넘게 이 날을 기억해 온 홍콩의 촛불도 이제 꺼졌습니다.\n\n#천안문 #6월4일 #중국공산당 #홍콩 #언론자유 #팩트체크",
   "threads_text": "1989년 6월 4일, 중국 군대는\n민주화를 요구하던 시민에게 총을 쐈습니다.\n정부 발표는 241명, 앰네스티는 수백~수천 명으로 봅니다.\n\n죽은 사람의 수조차 말할 수 없는 사회에서\n다른 진실은 얼마나 안전할까요?",
@@ -109,5 +109,18 @@
       "name": "Al Jazeera, Why are Hong Kong's Tiananmen vigil organisers facing prison (2026.8.21)",
       "url": "https://www.aljazeera.com/news/2026/8/21/why-are-hong-kongs-tiananmen-vigil-organisers-facing-prison"
     }
-  ]
+  ],
+  "published": {
+    "instagram": {
+      "id": "18121374074106538",
+      "permalink": "https://www.instagram.com/p/Dg4a4CmiSOk/",
+      "at": "2026-12-13T17:11+09:00"
+    },
+    "threads": {
+      "id": "18185762623449223",
+      "permalink": "https://www.threads.com/@weight.of.facts/post/Dg4bFR_llZ7",
+      "at": "2026-12-13T17:13+09:00"
+    }
+  },
+  "published_at": "2026-12-13T17:11+09:00"
 }
