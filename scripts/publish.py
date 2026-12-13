@@ -200,15 +200,12 @@ def published_today(now):
     return False
 
 
+POST_H, POST_M = 16, 53  # 매번 같은 시각에 올린다 (2026-12-13 사용자 지정: 오후 4시 53분)
+
+
 def time_slot_ok(now):
-    """오후 5시대 '그날의 무작위 분'이 지나면 올린다. 무작위 분은 날짜로 정해진다.
-    GitHub 예약 실행이 몇 시간씩 늦거나 빠지는 일이 잦아(2026-12) 자정 전까지 따라잡는다."""
-    import hashlib
-    target = int(hashlib.md5(now.date().isoformat().encode()).hexdigest(), 16) % 56  # 0~55분
-    if now.hour == 17:
-        print(f"오늘 목표 시각: 17:{target:02d}")
-        return now.minute >= target
-    return 18 <= now.hour <= 23  # 실행이 늦어졌을 때 그날 자정 전까지 따라잡기
+    """정해진 시각(16:53)이 지나면 올린다. 시계(keeper)가 정각에 깨우지만, 늦게 깨어나도 자정 전까지는 따라잡는다."""
+    return (now.hour, now.minute) >= (POST_H, POST_M)
 
 
 def finish_partial():
@@ -235,12 +232,12 @@ def run(force_folder=None):
         if not time_slot_ok(now):
             # GitHub 예약 실행은 하루 몇 번만, 아무 때나 깨어난다(2026-12). 목표 시각까지 5시간 40분 안이면
             # 이 실행이 기다렸다가 직접 올린다 (공개 저장소라 기다리는 시간은 무료).
-            import hashlib, time
-            m = int(hashlib.md5(now.date().isoformat().encode()).hexdigest(), 16) % 56
-            tgt = now.replace(hour=17, minute=m, second=0, microsecond=0)
+            import time
+            m = POST_M
+            tgt = now.replace(hour=POST_H, minute=POST_M, second=0, microsecond=0)
             wait = (tgt - now).total_seconds()
             if 0 < wait <= 5 * 3600 + 40 * 60:
-                print(f"목표 시각 17:{m:02d}까지 {int(wait // 60)}분 기다렸다가 올려요."); sys.stdout.flush()
+                print(f"목표 시각 {POST_H}:{m:02d}까지 {int(wait // 60)}분 기다렸다가 올려요."); sys.stdout.flush()
                 time.sleep(wait + 5)
                 now = datetime.datetime.now(KST)
             else:

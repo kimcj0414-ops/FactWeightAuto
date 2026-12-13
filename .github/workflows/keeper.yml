@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
-      EVENTS: "12:37=publish.yml:comments,17:00=publish.yml:run,22:37=publish.yml:comments"
+      EVENTS: "12:37=publish.yml:comments,16:53=publish.yml:run,22:37=publish.yml:comments"
     steps:
       - name: 이미 다른 시계가 돌고 있으면 끝내기
         id: alive
